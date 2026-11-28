@@ -67,7 +67,7 @@ jobs:
             postgres_tag: ""
           - axis: max
             # renovate: image=postgres
-            postgres_tag: "18-alpine"
+            postgres_tag: "19-alpine"
     runs-on: ubuntu-latest
     timeout-minutes: 30
     permissions:
