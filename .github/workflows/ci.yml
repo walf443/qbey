@@ -100,7 +100,7 @@ jobs:
             # renovate: image=mysql
             mysql_tag: "9.7"
             # renovate: image=mariadb
-            mariadb_tag: "12.3"
+            mariadb_tag: "13.0"
     runs-on: ubuntu-latest
     timeout-minutes: 30
     permissions:
